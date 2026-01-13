@@ -1,0 +1,56 @@
+
+
+[#Field:default]
+	
+	Add	: Tooltip	: $$DescName
+	
+
+
+
+
+
+[#Menu: Gateway of Tally]
+		
+	
+Add	: Key Item	: After	: @@locIndentUtilities	: @@IntegrationMenu		: D : Menu	: IntegrationAllMenu
+
+
+
+[Menu: IntegrationAllMenu]
+	
+Title		: $$LocaleString:"DownLoad Vouchers"
+
+Indent		: @@PurchaseInvoice						  	
+
+Key Item	:"DowLoad Purchase-Invoice"	: P	: Call	: AmtechPurchaseInvoice 
+
+Indent		: ""
+
+Indent		: @@AutoShudling
+
+Key Item	: ""
+
+Key Item	: "Auto-Scheduling"		: A	: Alter	: AutoSchedulingCashReceipt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		[Include: Purchase Invoice\Purchase Funtion .tdl]
+		[Include: Purchase Invoice\Purchase Json.tdl]
+		[Include: Purchase Invoice\Purchase Status.tdl]
+		[Include: Purchase Invoice\Date Report.tdl]
+		
+
+		[Include: Setting\Add On Hit.tdl]
+		[Include: Setting\Formula UDF.tdl]
+		[Include: Setting\Auto Shudder.tdl]
